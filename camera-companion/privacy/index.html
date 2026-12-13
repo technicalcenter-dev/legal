@@ -12,13 +12,16 @@ h1 { font-size: clamp(2rem, 5vw, 3rem); }
 </style></head>
 <body><main>
 <h1>Camera Companion Privacy Policy</h1>
-<p>Effective December 13, 2026</p>
+<p>Effective December 14, 2026</p>
 <p>Camera Companion is published by Zaid Alsheikh. This policy applies to the Android app <code>com.zaidsafa.cameracompanion</code>.</p>
 <h2>Camera access and shot settings</h2>
-<p>If you grant camera access, the app uses your phone's rear camera for the viewfinder and reads a frame when you request a scene suggestion. Scene recognition uses the bundled Google ML Kit model on your phone. Camera Companion does not save or upload camera frames. Exposure inputs and recommendations are held for the current shot and cleared when you leave it. The app has no account or advertising.</p>
+<p>If you grant camera access, the app uses your phone's rear camera for the viewfinder and reads a frame when you request scene analysis. Offline scene recognition uses the bundled Google ML Kit model on your phone. Offline analysis keeps camera frames on your device. The app does not save a photo history. Meter readings and recommendations are held for the current shot and cleared when you leave it. Camera Companion has no account or advertising.</p>
 <p>You can turn off camera access in Android Settings and still choose an effect and calculate exposure using a meter reading from your camera.</p>
+<h2>Optional OpenAI analysis</h2>
+<p>You can enable OpenAI analysis by entering your own OpenAI API key in Settings. Once enabled, tapping Analyze scene sends one resized phone viewfinder frame over HTTPS directly to OpenAI for scene recognition and framing advice. Camera Companion sends your API key to OpenAI to authorize that request. The app sends no frames in the background, and it does not include your Sony meter readings in the request. Charges apply to the OpenAI API account associated with your key.</p>
+<p>Camera Companion holds the API key in memory for the current app process. You can remove it from Settings or choose offline analysis. Camera Companion does not retain a copy of your frames on its own servers. The app asks OpenAI to disable response storage. OpenAI's own data controls and retention policies apply to requests, including possible abuse-monitoring retention. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API data controls</a> for details.</p>
 <h2>Diagnostics</h2>
-<p>Google says its ML Kit SDK collects diagnostics and usage information such as model and version of the device and app, per-installation identifiers, analysis timing and dimensions, and errors. Google encrypts its diagnostic data in transit. Camera frames and meter readings are not part of the data Camera Companion sends. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a> for details.</p>
+<p>Google says its ML Kit SDK collects diagnostics and usage information such as model and version of the device and app, per-installation identifiers, analysis timing and dimensions, and errors. Google encrypts its diagnostic data in transit. Camera frames and Sony meter readings are excluded from this SDK diagnostic collection. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a> for details.</p>
 <h2>Retention and contact</h2>
 <p>Camera Companion does not keep a photo or shot history. You can clear its local data in Android Settings or uninstall it. If you email us, we use the information you provide to respond and handle your request. For privacy questions or deletion requests about those communications, email <a href="mailto:dev@tc-safa.com">dev@tc-safa.com</a>.</p>
 </main></body></html>
